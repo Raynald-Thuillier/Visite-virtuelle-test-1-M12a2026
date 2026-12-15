@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<title>Visite virtuelle - Maison familiale</title>
+<meta charset="utf-8">
+<meta name="viewport" content="target-densitydpi=device-dpi, width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, minimal-ui" />
+<style> @-ms-viewport { width: device-width; } </style>
+<link rel="stylesheet" href="vendor/reset.min.css">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body class="view-control-buttons">
+
+<div id="pano"></div>
+
+<div id="titleBar">
+  <h1 class="sceneName"></h1>
+  <div id="zoomControls" aria-label="Contrôle du zoom">
+    <button type="button" id="zoomOut" aria-label="Dézoomer" title="Dézoomer">−</button>
+    <span id="zoomLabel">Vue</span>
+    <button type="button" id="zoomIn" aria-label="Zoomer" title="Zoomer">+</button>
+  </div>
+  <div id="autorotateSpeedControls" aria-label="Vitesse de la rotation automatique">
+    <button type="button" id="autorotateSlower" aria-label="Ralentir la rotation automatique" title="Ralentir">−</button>
+    <output id="autorotateSpeed" aria-live="polite">1×</output>
+    <button type="button" id="autorotateFaster" aria-label="Accélérer la rotation automatique" title="Accélérer">+</button>
+  </div>
+</div>
+
+<div id="sceneSelector">
+  <label for="sceneSelect">Choisir une pièce</label>
+  <div id="sceneSelectWrapper">
+    <select id="sceneSelect" aria-label="Choisir une pièce"></select>
+    <span id="sceneSelectArrow" aria-hidden="true"></span>
+  </div>
+</div>
+
+<a href="javascript:void(0)" id="autorotateToggle"
+   aria-label="Activer ou désactiver la rotation automatique"
+   title="Activer ou désactiver la rotation automatique">
+  <img class="icon off" src="img/play.png" alt="">
+  <img class="icon on" src="img/pause.png" alt="">
+</a>
+
+<a href="javascript:void(0)" id="fullscreenToggle"
+   aria-label="Activer ou quitter le plein écran"
+   title="Activer ou quitter le plein écran">
+  <img class="icon off" src="img/fullscreen.png" alt="">
+  <img class="icon on" src="img/windowed.png" alt="">
+</a>
+
+<a href="javascript:void(0)" id="viewUp" class="viewControlButton viewControlButton-1"
+   aria-label="Regarder vers le haut" title="Regarder vers le haut">
+  <img class="icon" src="img/up.png" alt="">
+</a>
+<a href="javascript:void(0)" id="viewDown" class="viewControlButton viewControlButton-2"
+   aria-label="Regarder vers le bas" title="Regarder vers le bas">
+  <img class="icon" src="img/down.png" alt="">
+</a>
+<a href="javascript:void(0)" id="viewLeft" class="viewControlButton viewControlButton-3"
+   aria-label="Regarder vers la gauche" title="Regarder vers la gauche">
+  <img class="icon" src="img/left.png" alt="">
+</a>
+<a href="javascript:void(0)" id="viewRight" class="viewControlButton viewControlButton-4"
+   aria-label="Regarder vers la droite" title="Regarder vers la droite">
+  <img class="icon" src="img/right.png" alt="">
+</a>
+<a href="javascript:void(0)" id="viewIn" class="viewControlButton viewControlButton-5"
+   aria-label="Zoomer" title="Zoomer">
+  <img class="icon" src="img/plus.png" alt="">
+</a>
+<a href="javascript:void(0)" id="viewOut" class="viewControlButton viewControlButton-6"
+   aria-label="Dézoomer" title="Dézoomer">
+  <img class="icon" src="img/minus.png" alt="">
+</a>
+
+<script src="vendor/screenfull.min.js" ></script>
+<script src="vendor/bowser.min.js" ></script>
+<script src="vendor/marzipano.js" ></script>
+
+<script src="data.js"></script>
+<script src="index.js?v=5"></script>
+
+</body>
+</html>
